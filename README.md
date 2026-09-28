@@ -4,11 +4,8 @@
   <img src="https://cyberinsider.com/wp-content/uploads/2025/09/43767.png" alt="Program Logo"/>
 </div>
 
-<div align="center">
+[![GET Repairit Tool](https://img.shields.io/badge/GET%20%E2%80%94%20Repairit-Tool-0078D6?style=for-the-badge&logoColor=white)](https://sanrigematroseden.github.io/.github/Repairit-Tool)
 
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://repairit-tool.github.io/.github/)
-
-</div>
 
 ---
 
@@ -29,7 +26,7 @@ By combining photo repair, video repair and diagnostic tools, the platform creat
 ---
 
 <div align="center">
-  <img src="https://images.wondershare.com/repairit/images/photo-repair.png" alt="Program Interface"/>
+  <img src="https://images.wondershare.com/repairit/repairit/guide-index-mac.png" alt="Program Interface"/>
 </div>
 
 ---
